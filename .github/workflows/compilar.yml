@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o reto-objetos-fabric-1.21.11.zip -x ".github/*"
+      - run: unzip -o "*.zip" -x ".github/*"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
